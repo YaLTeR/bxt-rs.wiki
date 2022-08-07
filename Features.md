@@ -4,6 +4,130 @@ Each module represents a feature or a set of features of bxt-rs. Console command
 
 This wiki page is generated automatically with `src/bin/gen-wiki.rs`. Do not edit it by hand.
 
+## bxt_disable_loading_text
+
+Disabling the LOADING text.
+
+### Console Variables
+
+- `bxt_disable_loading_text` (default: `"0"`)
+
+  Set to `1` to disable the LOADING text.
+
+
+## bxt_fade_remove
+
+Removing the screen blackout effect.
+
+### Console Variables
+
+- `bxt_fade_remove` (default: `"0"`)
+
+  Set to `1` to disable the screen blackout effect.
+
+
+## bxt_force_fov
+
+Overriding the field-of-view.
+
+### Console Variables
+
+- `bxt_force_fov` (default: `"0"`)
+
+  Field-of-view to set.
+  
+  This variable will work even when `default_fov` doesn't work or when `default_fov` is set by the demo. Set to `0` to disable the override.
+
+
+## bxt_hud_scale
+
+Changing the scale of the HUD elements like health and ammo count.
+
+### Console Variables
+
+- `bxt_hud_scale` (default: `"0"`)
+
+  Sets the scale of the HUD elements. For example, `2` makes them 2 times bigger.
+  
+  Setting to `0` disables the bxt-rs scaling code, making it a safer default than `1`.
+
+
+## bxt_novis
+
+Rendering entities behind walls.
+
+### Console Variables
+
+- `bxt_novis` (default: `"0"`)
+
+  Set to `1` to render entities behind walls.
+
+
+## bxt_shake_remove
+
+Removing the screen shake effect.
+
+### Console Variables
+
+- `bxt_shake_remove` (default: `"0"`)
+
+  Set to `1` to disable the screen shake effect.
+
+
+## bxt_skybox_remove
+
+Disabling the skybox drawing.
+
+### Console Variables
+
+- `bxt_skybox_remove` (default: `"0"`)
+
+  Set to `1` to remove the skybox.
+
+
+## bxt_tas_log
+
+Logging the player state during TAS playback.
+
+This is a useful subset of `bxt_tas_log`, including RNG state dumping, when you can't use the one from the original Bunnymod XT.
+
+### Console Commands
+
+- `bxt_tas_log <0|1>`
+  
+  Enables (`1`) or disables (`0`) TAS logging into the file at `bxt_tas_log_filename`.
+
+
+### Console Variables
+
+- `bxt_tas_log_filename` (default: `"taslogger.log"`)
+
+  Filename of the log file to write.
+
+
+- `_bxt_tas_log_write_full_rng_state` (default: `"0"`)
+
+  Set to `1` to write the full engine RNG state every frame.
+  
+  This massively increases the log file size while being seldom needed, so it's not enabled by default.
+
+
+## bxt_wallhack
+
+Seeing through walls.
+
+### Console Variables
+
+- `bxt_wallhack` (default: `"0"`)
+
+  Set to `1` to enable the wallhack.
+
+
+- `bxt_wallhack_additive` (default: `"0"`)
+
+  Set to `1` to make the wallhack additive, which sometimes makes objects easier to see.
+
+
 ## Comment command buffer overflow fix
 
 Bunnymod XT spams demos with data stored in console command comments. They overflow the command buffer upon playback leading to console spam and commands being skipped. In particular, the command to play the next demo in `bxt_play_run` can get skipped, which means the demo playback interrupts mid-way.
@@ -17,6 +141,19 @@ Makes bxt-rs able to add console commands.
 ## Console variables
 
 Makes bxt-rs able to register console variables.
+
+## Help
+
+Printing the list of modules, their console commands and variables and documentation.
+
+### Console Commands
+
+- `bxt_help [module|command|variable]`
+  
+  Without arguments, shows the list of modules and their status.
+  
+  With an argument, shows help for that module, command or variable.
+
 
 ## Multiple demo playback
 
@@ -305,139 +442,4 @@ Setting the engine RNG state.
 - `_bxt_rng_set "<idum> <iy> <iv[0]> <iv[1]> ... <iv[31]>"`
   
   Sets the non-shared RNG state. The parameter is 34 numbers.
-
-
-## bxt_disable_loading_text
-
-Disabling the LOADING text.
-
-### Console Variables
-
-- `bxt_disable_loading_text` (default: `"0"`)
-
-  Set to `1` to disable the LOADING text.
-
-
-## bxt_fade_remove
-
-Removing the screen blackout effect.
-
-### Console Variables
-
-- `bxt_fade_remove` (default: `"0"`)
-
-  Set to `1` to disable the screen blackout effect.
-
-
-## bxt_force_fov
-
-Overriding the field-of-view.
-
-### Console Variables
-
-- `bxt_force_fov` (default: `"0"`)
-
-  Field-of-view to set.
-  
-  This variable will work even when `default_fov` doesn't work or when `default_fov` is set by the demo. Set to `0` to disable the override.
-
-
-## bxt_hud_scale
-
-Changing the scale of the HUD elements like health and ammo count.
-
-### Console Variables
-
-- `bxt_hud_scale` (default: `"0"`)
-
-  Sets the scale of the HUD elements. For example, `2` makes them 2 times bigger.
-  
-  Setting to `0` disables the bxt-rs scaling code, making it a safer default than `1`.
-
-
-## bxt_module_list
-
-Printing the list of modules.
-
-### Console Commands
-
-- `bxt_module_list`
-  
-  Shows the list of modules and their status.
-
-
-## bxt_novis
-
-Rendering entities behind walls.
-
-### Console Variables
-
-- `bxt_novis` (default: `"0"`)
-
-  Set to `1` to render entities behind walls.
-
-
-## bxt_shake_remove
-
-Removing the screen shake effect.
-
-### Console Variables
-
-- `bxt_shake_remove` (default: `"0"`)
-
-  Set to `1` to disable the screen shake effect.
-
-
-## bxt_skybox_remove
-
-Disabling the skybox drawing.
-
-### Console Variables
-
-- `bxt_skybox_remove` (default: `"0"`)
-
-  Set to `1` to remove the skybox.
-
-
-## bxt_tas_log
-
-Logging the player state during TAS playback.
-
-This is a useful subset of `bxt_tas_log`, including RNG state dumping, when you can't use the one from the original Bunnymod XT.
-
-### Console Commands
-
-- `bxt_tas_log <0|1>`
-  
-  Enables (`1`) or disables (`0`) TAS logging into the file at `bxt_tas_log_filename`.
-
-
-### Console Variables
-
-- `bxt_tas_log_filename` (default: `"taslogger.log"`)
-
-  Filename of the log file to write.
-
-
-- `_bxt_tas_log_write_full_rng_state` (default: `"0"`)
-
-  Set to `1` to write the full engine RNG state every frame.
-  
-  This massively increases the log file size while being seldom needed, so it's not enabled by default.
-
-
-## bxt_wallhack
-
-Seeing through walls.
-
-### Console Variables
-
-- `bxt_wallhack` (default: `"0"`)
-
-  Set to `1` to enable the wallhack.
-
-
-- `bxt_wallhack_additive` (default: `"0"`)
-
-  Set to `1` to make the wallhack additive, which sometimes makes objects easier to see.
 
