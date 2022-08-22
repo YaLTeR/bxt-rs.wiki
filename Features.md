@@ -170,11 +170,16 @@ Playing multiple demos at once.
 
 Makes bxt-rs able to use the game's player movement collision detection.
 
-## TAS editor
+## TAS optimizer
 
 Brute-force optimization for TASes.
 
 ### Console Commands
+
+- `bxt_tas_optim_clear`
+  
+  Stops and disables the optimizer.
+
 
 - `bxt_tas_optim_minimize`
   
