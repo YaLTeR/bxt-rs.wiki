@@ -176,7 +176,7 @@ Brute-force optimization for TASes.
 
 ### Console Commands
 
-- `bxt_tas_optim_clear`
+- `bxt_tas_optim_disable`
   
   Stops and disables the optimizer.
 
