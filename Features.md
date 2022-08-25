@@ -186,6 +186,13 @@ Brute-force optimization for TASes.
   Minimizes the optimized script. This removes things like enabled autojump that does nothing because during this frame bulk the player never lands on the ground. It also joins together equivalent frame bulks.
 
 
+- `bxt_tas_optim_reset`
+  
+  Resets the optimizer path back to the non-optimized starting state.
+  
+  Use bxt_tas_optim_stop;bxt_tas_optim_reset after changing the optimization goal, or after toggling bxt_tas_optim_multiple_games, to start from scratch without having to replay the whole TAS.
+
+
 - `bxt_tas_optim_save`
   
   Saves the optimized script.
