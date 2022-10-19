@@ -414,6 +414,13 @@ Recording videos from demos and TAS playback.
   Frames-per-second of the recorded video.
 
 
+- `bxt_cap_sampling_exposure` (default: `"0"`)
+
+  How much of the sampled frame contributes to it. E.g. `1` means that the whole frame duration is averaged, `0.5` means that half of the frame is averaged, `0.25` means that a quarter of the frame is averaged, and so on. The averaging always happens towards the end of the frame: that is, an exposure of `0.5` means that every frame is an average of the second half of that frame's duration.
+  
+  `0` disables sampling.
+
+
 - `bxt_cap_slowdown` (default: `"1"`)
 
   Slowdown factor for the recording.
@@ -443,6 +450,11 @@ Recording videos from demos and TAS playback.
   Extra arguments to pass to FFmpeg.
   
   When using this variable, you might want to also add some of the following arguments, that bxt-rs adds automatically when this variable is unset: `-c:v libx264 -crf 15 -preset ultrafast -color_primaries bt709 -color_trc bt709 -colorspace bt709 -color_range tv -chroma_sample_location center`.
+
+
+- `_bxt_cap_sampling_min_fps` (default: `"7200"`)
+
+  Minimum recording FPS for frames that make up a sampled frame.
 
 
 ## _bxt_rng_set
