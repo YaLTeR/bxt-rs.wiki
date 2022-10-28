@@ -112,6 +112,17 @@ This is a useful subset of `bxt_tas_log`, including RNG state dumping, when you 
   This massively increases the log file size while being seldom needed, so it's not enabled by default.
 
 
+## bxt_viewmodel_remove
+
+Removing the viewmodel.
+
+### Console Variables
+
+- `bxt_viewmodel_remove` (default: `"0"`)
+
+  Set to `1` to disable rendering viewmodel.
+
+
 ## bxt_wallhack
 
 Seeing through walls.
