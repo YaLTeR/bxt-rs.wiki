@@ -172,6 +172,11 @@ Playing multiple demos at once.
 
 ### Console Commands
 
+- `bxt_play_folder <folder>`
+          
+  Plays back all demos in the folder in alphabetic order.
+
+
 - `bxt_play_run <name>`
   
   Plays back all `name_N.dem` demos in order.
