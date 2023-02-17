@@ -63,6 +63,17 @@ Rendering entities behind walls.
   Set to `1` to render entities behind walls.
 
 
+## bxt_scoreboard_remove
+
+Hiding the scoreboard.
+
+### Console Variables
+
+- `bxt_scoreboard_remove` (default: `"0"`)
+
+  Set to `1` to hide the scoreboard.
+
+
 ## bxt_shake_remove
 
 Removing the screen shake effect.
