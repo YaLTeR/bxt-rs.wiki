@@ -484,6 +484,24 @@ Recording videos from demos and TAS playback.
   Minimum recording FPS for frames that make up a sampled frame.
 
 
+## Video capture (one video per demo)
+
+Recording separate video for each demo being played.
+
+### Console Commands
+
+- `bxt_cap_separate_start [directory]`
+  
+  Starts recording every demo into its own separate video with the same file name. If directory is
+  provided, stores the videos in that directory, otherwise stores them in the same directory as the
+  corresponding demo file.
+  
+  This command should be coupled with `playdemo`, `bxt_play_run` or `bxt_play_folder`. For example:
+  `bxt_play_folder my_folder_with_demos;bxt_cap_separate_start`.
+  
+  Use `bxt_cap_stop` to stop the recording.
+
+
 ## _bxt_rng_set
 
 Setting the engine RNG state.
