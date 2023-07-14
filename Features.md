@@ -63,6 +63,17 @@ Rendering entities behind walls.
   Set to `1` to render entities behind walls.
 
 
+## bxt_remote_forbid
+
+Forbidding this game from connecting as a remote client to other instances.
+
+### Console Commands
+
+- `bxt_remote_forbid [0|1]`
+  
+  Disconnects this game from other game instances, and forbids future connections. If called with argument 0, then lets the game connect again.
+
+
 ## bxt_scoreboard_remove
 
 Hiding the scoreboard.
@@ -164,6 +175,10 @@ Makes bxt-rs able to add console commands.
 
 Makes bxt-rs able to register console variables.
 
+## Custom HUD
+
+Drawing custom HUD elements.
+
 ## Help
 
 Printing the list of modules, their console commands and variables and documentation.
@@ -239,7 +254,7 @@ Brute-force optimization for TASes.
   
   Initializes the optimization with the given script, starting from the given frame.
   
-  You're not meant to use this command directly. Instead, use `bxt_tas_optim_init` (without arguments) provided in Bunnymod XT, which sets the script name and frame number automatically.
+  You're not meant to use this command directly. Instead, use `bxt_tas_studio_optim_init` (without arguments) if using TAS Studio, or `bxt_tas_optim_init` (without arguments) provided in Bunnymod XT, which sets the script name and frame number automatically.
 
 
 - `_bxt_tas_optim_simulation_done`
@@ -411,6 +426,260 @@ This is not perfect and needs a Bunnymod XT patch to set `host_frametime` direct
 ## TAS server time fix
 
 Fixes server-side movement non-determinism when the player is stuck.
+
+## TAS studio
+
+Interactive editor for TASes.
+
+### Console Commands
+
+- `+bxt_tas_studio_insert_camera_line [key]`
+  
+  Hold to look around in the TAS editor.
+
+
+- `+bxt_tas_studio_look_around [key]`
+  
+  Hold to look around in the TAS editor.
+
+
+- `-bxt_tas_studio_insert_camera_line [key]`
+  
+  Hold to look around in the TAS editor.
+
+
+- `-bxt_tas_studio_look_around [key]`
+  
+  Hold to look around in the TAS editor.
+
+
+- `bxt_tas_studio_branch_clone`
+  
+  Clones the current branch.
+
+
+- `bxt_tas_studio_branch_focus <index>`
+  
+  Focuses branch with the given index.
+
+
+- `bxt_tas_studio_branch_focus_next`
+  
+  Focuses the next visible branch.
+
+
+- `bxt_tas_studio_branch_hide <index>`
+  
+  Hides the branch with the given index.
+
+
+- `bxt_tas_studio_branch_hide_and_focus_next <index>`
+  
+  Hides the currently focused branch and focuses the next visible branch.
+
+
+- `bxt_tas_studio_branch_show <index>`
+  
+  Shows the branch with the given index.
+
+
+- `bxt_tas_studio_close`
+  
+  Closes the TAS studio.
+
+
+- `bxt_tas_studio_convert_hltas <tas.hltas>`
+  
+  Converts the HLTAS into a TAS project with the same name and .hltasproj extension, plays it back and opens the TAS editor.
+
+
+- `bxt_tas_studio_delete`
+  
+  Deletes the selected frame bulk or the line under cursor in the camera editor.
+
+
+- `bxt_tas_studio_delete_last`
+  
+  Deletes the last frame bulk of the current branch.
+
+
+- `bxt_tas_studio_hide`
+  
+  Hides the frames before the one under cursor to avoid clutter. If there's no visible frame under the cursor, makes all frames visible.
+
+
+- `bxt_tas_studio_load <tas.hltasproj>`
+  
+  Loads the TAS project, plays it back and opens the TAS editor.
+
+
+- `bxt_tas_studio_new <filename> <starting command> <FPS>`
+  
+  Creates a new TAS project ready to use with the TAS studio.
+          
+  - filename is the filename of the project that will be created. The .hltasproj extension will be appended automatically.
+  - starting command is the command to launch the map or load the save which the TAS will start from, for example "map c1a0" or "load tas-start".
+  - FPS is the initial FPS for the TAS, for example 100 or 250 or 1000.
+  
+  The TAS will use your current movement settings such as bxt_bhopcap and sv_maxspeed.
+  
+  Example: bxt_tas_studio_new full_game "map c1a0" 100
+
+
+- `bxt_tas_studio_optim_apply`
+  
+  Applies the current best optimization result to the current branch.
+
+
+- `bxt_tas_studio_optim_init`
+  
+  Initializes the optimization starting from the selected frame bulk.
+
+
+- `bxt_tas_studio_redo`
+  
+  Redoes the last change to the script.
+
+
+- `bxt_tas_studio_replay`
+  
+  Replays the currently loaded TAS up to the stop frame.
+
+
+- `bxt_tas_studio_set_pitch <pitch>`
+  
+  Sets the pitch of the selected frame bulk.
+
+
+- `bxt_tas_studio_set_stop_frame [frame]`
+  
+  Sets the stop frame to the frame under the cursor, or to the given frame number, if provided. The
+  stop frame is a frame where the TAS playback stops and shows the TAS editor UI.
+
+
+- `bxt_tas_studio_set_yaw <yaw>`
+  
+  Sets the yaw of the selected frame bulk.
+
+
+- `bxt_tas_studio_smooth`
+  
+  Applies smoothing to the hovered segment.
+
+
+- `bxt_tas_studio_split`
+  
+  Splits the frame bulk at frame under cursor.
+
+
+- `bxt_tas_studio_toggle <what>`
+  
+  Toggles a value on the selected frame bulk.
+  
+  Values that you can toggle:
+  
+  - s03: speed increasing strafing
+  - s13: quick turn strafing
+  - s22: slow down strafing
+  - s00: speed increasing strafing to the left
+  - s01: speed increasing strafing to the right
+  - s10: quick turn strafing to the left
+  - s11: quick turn strafing to the right
+  - s06: left-right strafing
+  - s07: right-left strafing
+  - lgagst: makes autojump and ducktap trigger at optimal speed
+  - autojump
+  - ducktap
+  - jumpbug
+  - dbc: duck before collision
+  - dbcceilings: duck before collision, including ceilings
+  - dbg: duck before ground
+  - dwj: duck when jump (useful for the long-jump module)
+  - forward: +forward
+  - left: +moveleft
+  - right: +moveright
+  - back: +back
+  - up: +moveup
+  - down: +movedown
+  - jump: +jump
+  - duck: +duck
+  - use: +use
+  - attack1: +attack1
+  - attack2: +attack2
+  - reload: +reload
+
+
+- `bxt_tas_studio_undo`
+  
+  Undoes the last change to the script.
+
+
+- `bxt_tas_studio_unset_pitch`
+  
+  Unsets the pitch of the selected frame bulk.
+
+
+- `bxt_tas_studio_unset_yaw`
+  
+  Unsets the yaw of the selected frame bulk.
+
+
+- `_bxt_tas_studio_convert_hltas_from_bxt_tas_new <tas.hltas>`
+  
+  This is a command used internally by Bunnymod XT. You should use `bxt_tas_studio_convert_hltas` instead.
+
+
+- `_bxt_tas_studio_smooth_globally`
+  
+  Applies smoothing to the entire script.
+
+
+### Console Variables
+
+- `bxt_hud_tas_studio` (default: `"1"`)
+
+  Whether to show the TAS studio HUD when in the TAS editor.
+
+
+- `bxt_tas_studio_camera_editor` (default: `"0"`)
+
+  Switches the TAS editor to the camera editor mode.
+
+
+- `bxt_tas_studio_show_player_bbox` (default: `"0"`)
+
+  Whether to show the player bbox for the frame under the cursor.
+
+
+- `_bxt_tas_studio_auto_smoothing` (default: `"0"`)
+
+  Enables automatic global smoothing when working on the TAS. Requires a two-game setup.
+  
+  As you edit the TAS in the editor, it will be simulated in the second game as usual, then it will be simulated again with global smoothing applied to the entire script. The global-smoothed path will be displayed in orange alongside the original path.
+  
+  This is useful when working with global smoothing, as it will ever so slightly change the inputs, which can easily snowball into desyncs. Seeing the smoothed path will let you adjust the TAS to avoid big desyncs.
+
+
+- `_bxt_tas_studio_smooth_small_window_multiplier` (default: `"3"`)
+
+  Smoothing small window impact multiplier.
+  
+  Smoothing averages camera angles in a window centered around every frame. Within this window,there's a smaller window which has a higher contribution to the final smoothed camera angle. Thisconsole variable defines how much stronger the influence of the camera angles in the smaller windowis compared to the big window.
+
+
+- `_bxt_tas_studio_smooth_small_window_s` (default: `"0.03"`)
+
+  Smoothing small window size in seconds.
+  
+  Smoothing averages camera angles in a window centered around every frame. Within this window,there's a smaller window which has a higher contribution to the final smoothed camera angle. Thisconsole variable defines the size of the small window.
+
+
+- `_bxt_tas_studio_smooth_window_s` (default: `"0.15"`)
+
+  Smoothing window size in seconds.
+  
+  Smoothing averages camera angles in a window this big centered around every frame.
+
 
 ## Triangle drawing
 
