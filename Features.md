@@ -562,6 +562,11 @@ Interactive editor for TASes.
   Sets the yaw of the selected frame bulk.
 
 
+- `bxt_tas_studio_set_yawspeed`
+          
+  Sets the yawspeed of the selected frame bulk for constant turn rate strafing.
+
+
 - `bxt_tas_studio_smooth`
   
   Applies smoothing to the hovered segment.
@@ -587,6 +592,8 @@ Interactive editor for TASes.
   - s11: quick turn strafing to the right
   - s06: left-right strafing
   - s07: right-left strafing
+  - s40: constant turn rate to the left
+  - s41: constant turn rate to the right
   - lgagst: makes autojump and ducktap trigger at optimal speed
   - autojump
   - ducktap
@@ -769,6 +776,27 @@ Recording separate video for each demo being played.
   `bxt_play_folder my_folder_with_demos;bxt_cap_separate_start`.
   
   Use `bxt_cap_stop` to stop the recording.
+
+
+## Viewmodel sway
+
+Adding CS:GO-like weapon sway.
+
+### Console Variables
+
+- `bxt_viewmodel_sway` (default: `"0"`)
+
+  Setting to `1` enables weapon sway.
+
+
+- `bxt_viewmodel_sway_max` (default: `"100"`)
+
+  Max of sway.
+
+
+- `bxt_viewmodel_sway_rate` (default: `"0.02"`)
+
+  Rate of sway.
 
 
 ## _bxt_rng_set
