@@ -458,7 +458,7 @@ Interactive editor for TASes.
   Clones the current branch.
 
 
-- `bxt_tas_studio_branch_focus <index>`
+- `bxt_tas_studio_branch_focus_id <index>`
   
   Focuses branch with the given index.
 
@@ -468,17 +468,17 @@ Interactive editor for TASes.
   Focuses the next visible branch.
 
 
-- `bxt_tas_studio_branch_hide <index>`
-  
-  Hides the branch with the given index.
-
-
 - `bxt_tas_studio_branch_hide_and_focus_next <index>`
   
   Hides the currently focused branch and focuses the next visible branch.
 
 
-- `bxt_tas_studio_branch_show <index>`
+- `bxt_tas_studio_branch_hide_id <index>`
+  
+  Hides the branch with the given index.
+
+
+- `bxt_tas_studio_branch_show_id <index>`
   
   Shows the branch with the given index.
 
