@@ -546,6 +546,16 @@ Interactive editor for TASes.
   Replays the currently loaded TAS up to the stop frame.
 
 
+- `bxt_tas_studio_set_commands <console commands>`
+          
+  Sets the console commands of the selected frame bulk.
+
+
+- `bxt_tas_studio_set_frame_time <frame time>`
+          
+  Sets the frame time of the selected frame bulk.
+
+
 - `bxt_tas_studio_set_pitch <pitch>`
   
   Sets the pitch of the selected frame bulk.
