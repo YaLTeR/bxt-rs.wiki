@@ -663,6 +663,11 @@ Interactive editor for TASes.
   Switches the TAS editor to the camera editor mode.
 
 
+- `bxt_tas_studio_line_width` (default: `"1"`)
+
+  The line width used for TAS editor drawing, in pixels.
+
+
 - `bxt_tas_studio_show_player_bbox` (default: `"0"`)
 
   Whether to show the player bbox for the frame under the cursor.
