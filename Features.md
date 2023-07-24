@@ -273,6 +273,11 @@ Brute-force optimization for TASes.
 
 ### Console Variables
 
+- `bxt_tas_optim_change_pitch` (default: `"0"`)
+
+  When set to `1`, the optimizer will mutate the pitch angle on the frame bulks where it is set.
+
+
 - `bxt_tas_optim_change_single_frames` (default: `"0"`)
 
   Set to `0` to make the optimizer mutate entire frame bulks at once. Set to `1` to make the optimizer mutate individual frames.
