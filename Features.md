@@ -440,7 +440,7 @@ Interactive editor for TASes.
 
 - `+bxt_tas_studio_insert_camera_line [key]`
   
-  Hold to look around in the TAS editor.
+  Hold to insert camera lines in the camera editor mode.
 
 
 - `+bxt_tas_studio_look_around [key]`
@@ -450,7 +450,7 @@ Interactive editor for TASes.
 
 - `-bxt_tas_studio_insert_camera_line [key]`
   
-  Hold to look around in the TAS editor.
+  Hold to insert camera lines in the camera editor mode.
 
 
 - `-bxt_tas_studio_look_around [key]`
