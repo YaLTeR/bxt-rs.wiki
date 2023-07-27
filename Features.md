@@ -551,6 +551,16 @@ Interactive editor for TASes.
   Replays the currently loaded TAS up to the stop frame.
 
 
+- `bxt_tas_studio_select_next`
+  
+  Selects the next frame bulk.
+
+
+- `bxt_tas_studio_select_prev`
+  
+  Selects the previous frame bulk.
+
+
 - `bxt_tas_studio_set_commands <console commands>`
           
   Sets the console commands of the selected frame bulk.
