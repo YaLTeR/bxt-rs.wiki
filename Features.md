@@ -438,26 +438,6 @@ Interactive editor for TASes.
 
 ### Console Commands
 
-- `+bxt_tas_studio_insert_camera_line [key]`
-  
-  Hold to insert camera lines in the camera editor mode.
-
-
-- `+bxt_tas_studio_look_around [key]`
-  
-  Hold to look around in the TAS editor.
-
-
-- `-bxt_tas_studio_insert_camera_line [key]`
-  
-  Hold to insert camera lines in the camera editor mode.
-
-
-- `-bxt_tas_studio_look_around [key]`
-  
-  Hold to look around in the TAS editor.
-
-
 - `bxt_tas_studio_branch_clone`
   
   Clones the current branch.
@@ -513,9 +493,19 @@ Interactive editor for TASes.
   Hides the frames before the one under cursor to avoid clutter. If there's no visible frame under the cursor, makes all frames visible.
 
 
+- `+bxt_tas_studio_insert_camera_line [key]`
+  
+  Hold to insert camera lines in the camera editor mode.
+
+
 - `bxt_tas_studio_load <tas.hltasproj>`
   
   Loads the TAS project, plays it back and opens the TAS editor.
+
+
+- `+bxt_tas_studio_look_around [key]`
+  
+  Hold to look around in the TAS editor.
 
 
 - `bxt_tas_studio_new <filename> <starting command> <FPS>`
