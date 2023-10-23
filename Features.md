@@ -212,6 +212,28 @@ Playing multiple demos at once.
 
 Makes bxt-rs able to use the game's player movement collision detection.
 
+## Skybox name
+
+Changing skybox.
+
+### Console Commands
+
+- `bxt_skybox_reload`
+  
+  Forces skybox name change.
+
+
+### Console Variables
+
+- `bxt_skybox_name` (default: `""`)
+
+  Sets skybox name.
+  
+  This does not take effect instantaneously unless reload command is also invoked.
+  
+  Example: `bxt_skybox_name city`
+
+
 ## TAS optimizer
 
 Brute-force optimization for TASes.
