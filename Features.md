@@ -26,6 +26,17 @@ Removing the screen blackout effect.
   Set to `1` to disable the screen blackout effect.
 
 
+## bxt_fix_widescreen_fov
+
+Correcting widescreen vertical field-of-view.
+
+### Console Variables
+
+- `bxt_fix_widescreen_fov` (default: `"0"`)
+
+  Fixes reduction in vertical field-of-view of widescreen. Compatible with `bxt_force_fov.`
+
+
 ## bxt_force_fov
 
 Overriding the field-of-view.
