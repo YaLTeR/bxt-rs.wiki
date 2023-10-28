@@ -835,6 +835,20 @@ Recording separate video for each demo being played.
   Use `bxt_cap_stop` to stop the recording.
 
 
+## Video capture (skipping non-gameplay frames)
+
+Skipping loading or broken frames.
+
+### Console Variables
+
+- `bxt_cap_skip_non_gameplay_frames` (default: `"0"`)
+
+  Skipping recording non-gameplay frames such as main menu, loading screen, or demo load.
+  Set to `0` to disable. Set to `1` to enable.
+  
+  Any values higher than `1` will be the extra 'gameplay' frames being skipped. For example, `2` means one extra gameplay frame skipped during capture.
+
+
 ## Viewmodel sway
 
 Adding CS:GO-like weapon sway.
