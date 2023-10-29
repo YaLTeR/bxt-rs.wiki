@@ -172,6 +172,43 @@ Seeing through walls.
   Set to `1` to make the wallhack additive, which sometimes makes objects easier to see.
 
 
+## Campath
+
+Loading and exporting campath motion .cam or .bvh by HLAE and its Blender addon.
+
+### Console Commands
+
+- `bxt_campath_export_start [filename.cam]`
+  
+  Starts capturing player's position and viewangle from either gameplay or demo into .cam format.
+  
+  Automatically stops when demo stops.
+  
+  When capturing motion from demo, in order to speed up, try `timedemo "demoname"`.
+
+
+- `bxt_campath_export_stop`
+          
+  Stops capturing player motion.
+
+
+- `bxt_campath_force_live`
+  
+  Forces campath to execute and reset related states. Useful for playing back specifically during live gameplay.
+
+
+### Console Variables
+
+- `bxt_campath_load` (default: `""`)
+
+  Loads campath .cam or .bvh file for playback during demo.
+
+
+- `bxt_campath_offset` (default: `"-0.25"`)
+
+  Offsets time values in second of each campath entry. Offset can be negative. Default is -0.25.
+
+
 ## Comment command buffer overflow fix
 
 Bunnymod XT spams demos with data stored in console command comments. They overflow the command buffer upon playback leading to console spam and commands being skipped. In particular, the command to play the next demo in `bxt_play_run` can get skipped, which means the demo playback interrupts mid-way.
