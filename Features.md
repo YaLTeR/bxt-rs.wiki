@@ -63,6 +63,36 @@ Changing the scale of the HUD elements like health and ammo count.
   Setting to `0` disables the bxt-rs scaling code, making it a safer default than `1`.
 
 
+## bxt_lightstyle
+
+Change rendering light styles.
+
+### Console Commands
+
+- `Apply lightstyle changes. Takes an optional argument for instantly applying a preset.`
+
+
+### Console Variables
+
+- `bxt_lightstyle` (default: `"0"`)
+
+  Preset controls. Must invoke apply command to take effects. Persists across level changes.
+  
+  0: Off
+  1: Maximum brightness
+  2: Full bright
+  3: Maximum darkness
+  4: Mildy darker
+
+
+- `bxt_lightstyle_custom` (default: `""`)
+
+  Custom controls. Takes precedence over preset when using bxt_lightstyle_apply.
+  
+  First value is effect. Second value is amount.
+  E.g.: bxt_lightstyle_custom "1 nomnomnom".
+
+
 ## bxt_novis
 
 Rendering entities behind walls.
