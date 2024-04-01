@@ -69,7 +69,9 @@ Change rendering light styles.
 
 ### Console Commands
 
-- `Apply lightstyle changes. Takes an optional argument for instantly applying a preset.`
+- `bxt_lightstyle_apply [preset]`
+  
+  Apply lightstyle changes. Takes an optional argument for instantly applying a preset.
 
 
 ### Console Variables
@@ -78,11 +80,11 @@ Change rendering light styles.
 
   Preset controls. Must invoke apply command to take effects. Persists across level changes.
   
-  0: Off
-  1: Maximum brightness
-  2: Full bright
-  3: Maximum darkness
-  4: Mildy darker
+  - `0`: Off
+  - `1`: Maximum brightness
+  - `2`: Full bright
+  - `3`: Maximum darkness
+  - `4`: Mildy darker
 
 
 - `bxt_lightstyle_custom` (default: `""`)
@@ -90,7 +92,7 @@ Change rendering light styles.
   Custom controls. Takes precedence over preset when using bxt_lightstyle_apply.
   
   First value is effect. Second value is amount.
-  E.g.: bxt_lightstyle_custom "1 nomnomnom".
+  E.g.: `bxt_lightstyle_custom "1 nomnomnom"`.
 
 
 ## bxt_novis
