@@ -643,6 +643,11 @@ Interactive editor for TASes.
   Replays the currently loaded TAS up to the stop frame.
 
 
+- `bxt_tas_studio_replay_views`
+  
+  Replays the currently loaded camera views of TAS up to the stop frame.
+
+
 - `bxt_tas_studio_select_next`
   
   Selects the next frame bulk.
