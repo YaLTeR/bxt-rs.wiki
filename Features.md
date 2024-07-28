@@ -15,6 +15,26 @@ Disabling the LOADING text.
   Set to `1` to disable the LOADING text.
 
 
+## bxt_emit_sound
+
+Emitting and stopping sounds.
+
+### Console Commands
+
+- `bxt_emit_sound <sound> <channel> [volume] [from] [to] [attenuation] [flag] [pitch]`
+  Plays sound file directly from SV_StartSound.
+
+
+- `bxt_emit_sound_dynamic <sound> <channel> [volume] [from] [to] [attenuation] [flag] [pitch]`
+  
+  Plays sound file directly from S_StartDynamicSound.
+
+
+- `bxt_emit_sound_stop_sound_except <list of channels seperated by space>.`
+          
+  Stops emitting sounds from every channel except given list of channels.
+
+
 ## bxt_fade_remove
 
 Removing the screen blackout effect.
