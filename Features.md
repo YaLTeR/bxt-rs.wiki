@@ -716,6 +716,8 @@ Interactive editor for TASes.
   - s07: right-left strafing
   - s40: constant turn rate to the left
   - s41: constant turn rate to the right
+  - s50: accelerated turn to the left
+  - s51: accelerated turn to the right
   - lgagst: makes autojump and ducktap trigger at optimal speed
   - autojump
   - ducktap
