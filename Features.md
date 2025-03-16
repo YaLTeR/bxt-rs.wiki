@@ -312,6 +312,16 @@ Playing multiple demos at once.
 
 Makes bxt-rs able to use the game's player movement collision detection.
 
+## Show player model in HLTV spectate
+
+When recording a demo with a custom camera path, you frequently want to see the player in third person. There are two ways to do this.
+
+- `playdemo` and `thirdperson`. If a campath is loaded, this is the most straightforward way to record. The player model will always show up.
+
+- `viewdemo` and `dem_forcehltv 1`. This gives you more functionality such as pausing, fast-forwarding, and rewinding. However, the player model is not consistently visible.
+
+This module makes the player model consistently visible in `viewdemo` with `dem_forcehltv 1`.
+
 ## Skybox name
 
 Changing skybox.
