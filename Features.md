@@ -261,6 +261,19 @@ Loading and exporting campath motion .cam or .bvh by HLAE and its Blender addon.
   Offsets time values in second of each campath entry. Offset can be negative. Default is -0.25.
 
 
+- `bxt_campath_rotate` (default: `"0"`)
+
+  Rotates all camera points about the Z-up axis at the origin by this angle in degrees.
+  
+  HLAE CAM format is mainly for Source. But, Source horizontal rotation is slightly different from GoldSrc.
+  
+  If you want to import campath created in Blender based on map file exported from TrenchBroom or jack, you should set this value to 90. 
+  
+  If you want to export campath to Blender based on map file exported from TrenchBroom or jack, you should set this value to -90.
+  
+  Other tools such as Nem's Crafty are meant for Source. Its OBJ export implicitly adds rotation. Therefore, you don't need to add rotation.
+
+
 ## Comment command buffer overflow fix
 
 Bunnymod XT spams demos with data stored in console command comments. They overflow the command buffer upon playback leading to console spam and commands being skipped. In particular, the command to play the next demo in `bxt_play_run` can get skipped, which means the demo playback interrupts mid-way.
